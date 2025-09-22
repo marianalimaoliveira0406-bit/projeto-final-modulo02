@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Tarefa</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a href="dashboard.html" class="btn">&larr; Voltar</a>
+    </header>
+    <main class="container">
+        <h1>Editar Tarefa</h1>
+        <!-- redireciona para dashboard.html ao salvar -->
+        <form class="task-form" action="dashboard.html" method="get">
+            <input type="text" name="titulo" value="Estudar HTML" required>
+            <textarea name="descricao">Praticar estruturação semântica</textarea>
+            <button type="submit">Salvar</button>
+        </form>
+    </main>
+</body>
+</html>
